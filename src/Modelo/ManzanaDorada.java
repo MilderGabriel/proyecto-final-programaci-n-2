@@ -58,12 +58,8 @@ public class ManzanaDorada extends Comida{
                     @Override
                     public void run() {
                         activa = false;
-                        tiempoRestante = 10;
                     }
                 }, DESAPARICION);
-            }
-            else {
-                tiempoRestante = 10;
             }
         }
     }

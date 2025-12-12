@@ -9,9 +9,9 @@ import java.util.List;
 
 public class JPanelSerpiente extends JPanel {
     private static final int TAMAÑO_CELDA = 20;
-    private int[] serpienteX = {300, 280, 260, 240, 220};
-    private int[] serpienteY = {400, 400, 400, 400, 400};
-    private int longitud = 5;
+    private int[] serpienteX;
+    private int[] serpienteY;
+    private int longitud;
 
     private List<Comida> comidas;
 
@@ -51,7 +51,6 @@ public class JPanelSerpiente extends JPanel {
         }
     }
 
-
     private void dibujarComidas(Graphics g) {
             if (comidas == null) {
                 return;
@@ -61,7 +60,7 @@ public class JPanelSerpiente extends JPanel {
                 g.setColor(comida.getColor());
                 g.fillOval(comida.getPosicionX(),comida.getPosicionY(),TAMAÑO_CELDA, TAMAÑO_CELDA);
                 g.setColor(Color.BLACK);
-                g.drawOval(comida.getPosicionX(), comida.getPosicionY(), TAMAÑO_CELDA, TAMAÑO_CELDA);
+                g.drawOval(comida.getPosicionX(),comida.getPosicionY(), TAMAÑO_CELDA, TAMAÑO_CELDA);
             }
     }
 

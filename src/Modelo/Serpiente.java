@@ -27,6 +27,7 @@ public class Serpiente {
     public void crecer(){
         this.longitud += 1;
     }
+
     public void cambiarDireccion(String nuevaDireccion){
         if (this.direccion.equals("Derecha") && nuevaDireccion.equals("Izquierda")) {
             return;}
@@ -52,11 +53,18 @@ public class Serpiente {
 
         }
     }
+    public boolean colisionConCuerpo() {
+        for (int i = 1; i < longitud; i++) {
+            if (posicionesX[0] == posicionesX[i] && posicionesY[0] == posicionesY[i]) {
+                return true;
+            }
+        }
+        return false;
+    }
 
     public int[] getPosicionesX() {
         return posicionesX;
     }
-
     public int[] getPosicionesY() {
         return posicionesY;
     }
@@ -68,13 +76,5 @@ public class Serpiente {
     }
     public int getLongitud() {
         return longitud;
-    }
-    public boolean colisionConCuerpo() {
-        for (int i = 1; i < longitud; i++) {
-            if (posicionesX[0] == posicionesX[i] && posicionesY[0] == posicionesY[i]) {
-                return true;
-            }
-        }
-        return false;
     }
 }

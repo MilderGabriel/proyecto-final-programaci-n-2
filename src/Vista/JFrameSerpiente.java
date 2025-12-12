@@ -34,8 +34,6 @@ public class JFrameSerpiente extends JFrame {
         menu.setVisible(false);
         gameOver.setVisible(false);
 
-        getContentPane().removeAll();
-
         add(panel_serpiente, BorderLayout.CENTER);
         panel_serpiente.setVisible(true);
         panel_serpiente.requestFocusInWindow();

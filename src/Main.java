@@ -41,7 +41,6 @@ void main() {
         controlador.detener();
         controlador.reiniciarJuego();
         ventana.MostrarJuego();
-        panel_serpiente.addKeyListener(controlador);
         controlador.actualizarVista();
         panel_serpiente.requestFocusInWindow();
         controlador.iniciar();

@@ -27,8 +27,8 @@ public class Juego {
         if(comidaDevorada != null) {
             int puntosGanados = comidaDevorada.getPuntos();
             puntuacion += puntosGanados;
-            if (puntuacion < 0) {
-                puntuacion = 0;
+            if(puntuacion < 0){
+                juego_activo = false;
             }
             if (puntosGanados > 0) {
                 serpiente.crecer();

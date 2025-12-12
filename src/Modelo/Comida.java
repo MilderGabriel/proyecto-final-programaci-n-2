@@ -20,8 +20,8 @@ public abstract class Comida {
 
     }
     public void generarPosicion(){
-        this.posicionX = random.nextInt((28)+ 2)* 20;
-        this.posicionY = random.nextInt((34)+ 4) * 20;
+        this.posicionX = random.nextInt(29) * 20;
+        this.posicionY = random.nextInt(34) * 20 + 80;
     }
 
     public abstract void iniciarComportamiento();

@@ -26,8 +26,8 @@ public class Decoracion {
     }
 
     private void generarNuevaPosicion(int index) {
-        posicionX[index] = random.nextInt((27)+ 2) * 20;
-        posicionY[index] = random.nextInt((36)+ 2) * 20;
+        posicionX[index] = random.nextInt(29)* 20;
+        posicionY[index] = random.nextInt(34) * 20 + 80;;
         tipoDecoracion[index] = generarTipoDecoracion();
     }
 

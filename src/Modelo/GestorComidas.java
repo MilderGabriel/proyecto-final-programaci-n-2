@@ -38,7 +38,7 @@ public class GestorComidas {
             ((ManzanaRoja) comida).generarPosicion();
         } else if (comida instanceof ManzanaVerde) {
             ((ManzanaVerde) comida).regenerar();
-        } else if (comida instanceof ManzanaDorada) {
+        } else {
             comida.setActiva(false);
         }
     }
